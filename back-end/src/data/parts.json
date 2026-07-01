@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cpu-1",
+    "name": "Intel Core i5",
+    "price": 250,
+    "category": "CPU",
+    "incompatibleWith": ["mobo-2"]
+  },
+  {
+    "id": "cpu-2",
+    "name": "AMD Ryzen 5",
+    "price": 220,
+    "category": "CPU",
+    "incompatibleWith": ["mobo-1"]
+  },
+  {
+    "id": "cpu-3",
+    "name": "Intel Core i9",
+    "price": 480,
+    "category": "CPU",
+    "incompatibleWith": ["mobo-2"]
+  },
+
+  {
+    "id": "mobo-1",
+    "name": "Intel Z790 Motherboard",
+    "price": 150,
+    "category": "Motherboard",
+    "incompatibleWith": ["cpu-2"]
+  },
+  {
+    "id": "mobo-2",
+    "name": "AMD B650 Motherboard",
+    "price": 140,
+    "category": "Motherboard",
+    "incompatibleWith": ["cpu-1", "cpu-3"]
+  },
+
+  {
+    "id": "ram-1",
+    "name": "16GB DDR4 RAM",
+    "price": 80,
+    "category": "RAM",
+    "incompatibleWith": []
+  },
+  {
+    "id": "ram-2",
+    "name": "32GB DDR5 RAM",
+    "price": 160,
+    "category": "RAM",
+    "incompatibleWith": []
+  },
+
+  {
+    "id": "gpu-1",
+    "name": "GeForce RTX 4060",
+    "price": 320,
+    "category": "GPU",
+    "incompatibleWith": []
+  },
+  {
+    "id": "gpu-2",
+    "name": "GeForce RTX 4090",
+    "price": 700,
+    "category": "GPU",
+    "incompatibleWith": ["psu-1"]
+  },
+
+  {
+    "id": "storage-1",
+    "name": "1TB NVMe SSD",
+    "price": 90,
+    "category": "Storage",
+    "incompatibleWith": []
+  },
+  {
+    "id": "storage-2",
+    "name": "2TB NVMe SSD",
+    "price": 150,
+    "category": "Storage",
+    "incompatibleWith": []
+  },
+
+  {
+    "id": "psu-1",
+    "name": "550W Bronze PSU",
+    "price": 60,
+    "category": "PSU",
+    "incompatibleWith": ["gpu-2"]
+  },
+  {
+    "id": "psu-2",
+    "name": "850W Gold PSU",
+    "price": 120,
+    "category": "PSU",
+    "incompatibleWith": []
+  }
+]
